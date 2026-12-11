@@ -1,9 +1,10 @@
 # FOMO研究院 — PDF 索引
 
-> 共 177 篇  •  總大小 2158.5 MB
+> 共 178 篇  •  總大小 2165.3 MB
 
 | 日期 | 類型 | 標題 | 字數 | 圖 | 標籤 |
 |------|------|------|------|----|------|
+| 2026-12-10 | 💎 付費 | [需求確定了，誰來付錢？｜財報解剖： Broadcom 博通 https://github.com/kevin147521/fomo-archive/releases/download/pdf-archive/%28AVGO%29%EF%BD%9C26%E5%B9%B412%E6%9C%88%5D%282026-12-10_paid_%E9%9C%80%E6%B1%82%E7%A2%BA%E5%AE%9A%E4%BA%86%EF%BC%8C%E8%AA%B0%E4%BE%86%E4%BB%98%E9%8C%A2%EF%BC%9F%EF%BD%9C%E8%B2%A1%E5%A0%B1%E8%A7%A3%E5%89%96%EF%BC%9A-Broadcom-%E5%8D%9A%E9%80%9A-%28AVGO%29%EF%BD%9C26%E5%B9%B412%E6%9C%88.pdf) | 4403 | 0 | 財報解剖 |
 | 2026-12-09 | 💎 付費 | [有錢也買不到，為何股價卻腰斬？是抄底良機，還是時代終結？ - 深入分析第72期：Hermès https://github.com/kevin147521/fomo-archive/releases/download/pdf-archive/%E6%84%9B%E9%A6%AC%E4%BB%95%5D%282026-12-09_paid_%E6%9C%89%E9%8C%A2%E4%B9%9F%E8%B2%B7%E4%B8%8D%E5%88%B0%EF%BC%8C%E7%82%BA%E4%BD%95%E8%82%A1%E5%83%B9%E5%8D%BB%E8%85%B0%E6%96%AC%EF%BC%9F%E6%98%AF%E6%8A%84%E5%BA%95%E8%89%AF%E6%A9%9F%EF%BC%8C%E9%82%84%E6%98%AF%E6%99%82%E4%BB%A3%E7%B5%82%E7%B5%90%EF%BC%9F-%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90%E7%AC%AC72%E6%9C%9F%EF%BC%9AHerm%C3%A8s-%E6%84%9B%E9%A6%AC%E4%BB%95.pdf) | 9344 | 0 | 每週深入分析 |
 | 2026-12-05 | 💎 付費 | [OpenAI營收零增長？AI準備令比特幣歸零？NVIDIA 聽證會背後的訊息？ - https://github.com/kevin147521/fomo-archive/releases/download/pdf-archive/KP%E6%80%9D%E8%80%83%E7%AD%86%E8%A8%98%28%E7%AC%AC71%E6%9C%9F%29%5D%282026-12-05_paid_OpenAI%E7%87%9F%E6%94%B6%E9%9B%B6%E5%A2%9E%E9%95%B7%EF%BC%9FAI%E6%BA%96%E5%82%99%E4%BB%A4%E6%AF%94%E7%89%B9%E5%B9%A3%E6%AD%B8%E9%9B%B6%EF%BC%9FNVIDIA-%E8%81%BD%E8%AD%89%E6%9C%83%E8%83%8C%E5%BE%8C%E7%9A%84%E8%A8%8A%E6%81%AF%EF%BC%9F-KP%E6%80%9D%E8%80%83%E7%AD%86%E8%A8%98%28%E7%AC%AC71%E6%9C%9F%29.pdf) | 9375 | 0 | 思考筆記 |
 | 2026-12-02 | 💎 付費 | [半導體跌了四成，這次是 1994，2018，2022，還是 2000？盈利不斷調高，但為何總是漲不上去？ - https://github.com/kevin147521/fomo-archive/releases/download/pdf-archive/%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90%E7%AC%AC71%E6%9C%9F%5D%282026-12-02_paid_%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%B7%8C%E4%BA%86%E5%9B%9B%E6%88%90%EF%BC%8C%E9%80%99%E6%AC%A1%E6%98%AF-1994%EF%BC%8C2018%EF%BC%8C2022%EF%BC%8C%E9%82%84%E6%98%AF-2000%EF%BC%9F%E7%9B%88%E5%88%A9%E4%B8%8D%E6%96%B7%E8%AA%BF%E9%AB%98%EF%BC%8C%E4%BD%86%E7%82%BA%E4%BD%95%E7%B8%BD%E6%98%AF%E6%BC%B2%E4%B8%8D%E4%B8%8A%E5%8E%BB%EF%BC%9F-%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90%E7%AC%AC71%E6%9C%9F.pdf) | 9812 | 0 | 每週深入分析 |
